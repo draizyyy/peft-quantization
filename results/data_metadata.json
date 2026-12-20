@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B",
+  "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "dataset": "Salesforce/wikitext",
+  "dataset_config": "wikitext-2-raw-v1",
+  "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "length": 128,
+  "raw_counts": {
+    "train": {
+      "rows": 36718,
+      "tokens": 2517233
+    },
+    "validation": {
+      "rows": 3760,
+      "tokens": 262211
+    }
+  },
+  "train_blocks": 19665,
+  "validation_blocks": 128,
+  "train_hash": "d7f2a6031b3c3fa82122311a9b42f655e9ead777fff9d6388881a23a696ef569",
+  "validation_hash": "45fda85b6fa812e22d6c5a29e163b3a3ac3b0d5b4b7bcdf188f4fd037b442d3d",
+  "validation_sample_seed": 2026
+}

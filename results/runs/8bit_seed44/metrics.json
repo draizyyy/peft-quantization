@@ -1,0 +1,18 @@
+{
+  "bits": 8,
+  "seed": 44,
+  "trainable_params": 9232384,
+  "initial_val_loss": 3.0263483515009284,
+  "initial_val_ppl": 20.621791397258622,
+  "val_loss": 2.6130494428798556,
+  "val_ppl": 13.64058367442408,
+  "training_seconds": 194.281346601,
+  "peak_allocated_mib": 3522.58984375,
+  "peak_reserved_mib": 3658.0,
+  "peak_device_mib": 4256.1875,
+  "nvml_errors": [],
+  "skipped_updates": 0,
+  "steps": 100,
+  "train_targets": 50800,
+  "val_targets": 16256
+}

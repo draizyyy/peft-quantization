@@ -1,0 +1,16 @@
+{
+  "steps": 100,
+  "eval_every": 25,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "length": 128,
+  "val_blocks": 128,
+  "batch_size": 1,
+  "accumulation": 4,
+  "model": "Qwen/Qwen2.5-1.5B",
+  "cache": "cache",
+  "output": "results"
+}

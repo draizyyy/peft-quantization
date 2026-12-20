@@ -1,0 +1,42 @@
+[
+  {
+    "bits": 8,
+    "runs": 3,
+    "initial_val_loss_mean": 3.0263483515009284,
+    "initial_val_loss_sd": 0.0,
+    "val_loss_mean": 2.6169455566753945,
+    "val_loss_sd": 0.0034221213795290204,
+    "val_ppl_mean": 13.693886030221567,
+    "val_ppl_sd": 0.04682149382870417,
+    "peak_allocated_mib_mean": 3523.6533203125,
+    "peak_allocated_mib_sd": 1.2586685963497348,
+    "peak_reserved_mib_mean": 3659.3333333333335,
+    "peak_reserved_mib_sd": 1.1547005383792515,
+    "peak_device_mib_mean": 4257.520833333333,
+    "peak_device_mib_sd": 1.1547005383792515,
+    "training_seconds_mean": 190.15692122933334,
+    "training_seconds_sd": 4.391456396622741,
+    "skipped_updates_mean": 0,
+    "skipped_updates_sd": 0.0
+  },
+  {
+    "bits": 4,
+    "runs": 3,
+    "initial_val_loss_mean": 3.1166593115776777,
+    "initial_val_loss_sd": 0.0,
+    "val_loss_mean": 2.6774321931103864,
+    "val_loss_sd": 0.005882562040496009,
+    "val_ppl_mean": 14.547857587500577,
+    "val_ppl_sd": 0.0856896085681356,
+    "peak_allocated_mib_mean": 3015.71630859375,
+    "peak_allocated_mib_sd": 0.0,
+    "peak_reserved_mib_mean": 3206.0,
+    "peak_reserved_mib_sd": 0.0,
+    "peak_device_mib_mean": 3796.1875,
+    "peak_device_mib_sd": 0.0,
+    "training_seconds_mean": 140.27189239200015,
+    "training_seconds_sd": 2.2743109332062654,
+    "skipped_updates_mean": 0,
+    "skipped_updates_sd": 0.0
+  }
+]

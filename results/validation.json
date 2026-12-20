@@ -1,0 +1,22 @@
+{
+  "paired_adapter_hash_match": false,
+  "adapter_hash_mismatches": [
+    {
+      "seed": 42,
+      "8bit": "438c5d8296cf6317720111036682a7aff3175ecc318b40fd598266ecfba0e0e1",
+      "4bit": "bc0120773024afec8c613e8f3f2d8cadd09f479969772a3e1f8a19063bd0fb65"
+    },
+    {
+      "seed": 43,
+      "8bit": "32f60a026310b845e853db383ac0d3866fbe64f4d51083f10b6e7706689395ce",
+      "4bit": "9cd95c33827694217fe5dbf60dfb44f66b9189784cf42d5b90ca97fe0c36b0a5"
+    },
+    {
+      "seed": 44,
+      "8bit": "e7b13cb782840ae7caa4ce716c37b5ce5087bf9ad0f81466f0fa70c3a4aafec0",
+      "4bit": "8678b735fc9c0be947fe315c39795b5ba6b5c97b9c26bbed548b97d9b53ee285"
+    }
+  ],
+  "other_protocol_checks_passed": true,
+  "exploratory_comparison": true
+}

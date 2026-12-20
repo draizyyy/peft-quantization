@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+cache/
+results/smoke/
+*.safetensors
+*.pt
+*.pyc
+.benchmarks/
+results_reproduction/
+.ipynb_checkpoints/
